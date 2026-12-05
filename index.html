@@ -1,164 +1,436 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Cong Dinh Nguyen – CV</title>
-<style>
-@page { size: A4; margin: 13mm 14mm 12mm 14mm; }
-* { box-sizing: border-box; }
-body { font-family: "Inter", "Roboto", sans-serif; font-size: 9.6pt; line-height: 1.38; color: #1d1d1f; margin: 0 auto; max-width: 860px; padding: 24px 20px; }
-@media print { body { padding: 0; max-width: none; } }
-a { color: #1a5fb4; text-decoration: none; }
-header { border-bottom: 2px solid #1a5fb4; padding-bottom: 7px; margin-bottom: 4px; }
-h1 { font-size: 21pt; margin: 0; letter-spacing: -0.3px; }
-.title { font-weight: 600; font-size: 10.6pt; color: #1a5fb4; margin: 2px 0 4px; }
-.contact { font-size: 9pt; color: #444; }
-h2 { font-size: 10.6pt; text-transform: uppercase; letter-spacing: 0.8px; color: #1a5fb4; margin: 11px 0 4px; padding-bottom: 2px; border-bottom: 1px solid #d0d7e2; }
-p { margin: 0 0 3px; }
-ul { margin: 2px 0 4px; padding-left: 15px; }
-li { margin: 0 0 1.5px; }
-.entry { margin: 6px 0 2px; }
-.entry .row, .entry .role { break-after: avoid; }
-li { break-inside: avoid; }
-.row { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
-.name { font-weight: 700; }
-.date { font-size: 8.8pt; color: #555; white-space: nowrap; }
-.role { font-style: italic; color: #444; font-size: 9.1pt; }
-.tech { color: #555; font-size: 8.9pt; }
-.tech b { color: #333; }
-.skills li { margin-bottom: 2px; }
-.two { columns: 2; column-gap: 18px; }
-.two li { break-inside: avoid; }
-</style></head>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nguyễn Công Định · Network Engineer → DevOps</title>
+  <meta name="description" content="Nguyễn Công Định, IT Specialist tại RT Holdings: vận hành mạng Cisco và Meraki, tự động hóa bằng Python, hạ tầng AWS bằng Terraform và Kubernetes. Đang tìm vị trí DevOps Engineer.">
+  <meta property="og:title" content="Nguyễn Công Định · Network Engineer → DevOps">
+  <meta property="og:description" content="Cisco/Meraki networking, Python automation, AWS with Terraform, Kubernetes HA. Open to DevOps Engineer roles.">
+  <meta property="og:image" content="assets/img/avatar.jpg">
+  <meta property="og:type" content="website">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#121417">
+  <link rel="icon" type="image/png" href="assets/img/avatar-64.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
 <body>
-<header>
-<h1>Cong Dinh Nguyen</h1>
-<div class="title">Junior DevOps Engineer | CCNA • Kubernetes • AWS • Terraform • Docker • CI/CD</div>
-<div class="contact">Ho Chi Minh City, Vietnam · <a href="mailto:nguyencongdinhh@gmail.com">nguyencongdinhh@gmail.com</a><br>
-GitHub: <a href="https://github.com/Cndinh3124">github.com/Cndinh3124</a> · Portfolio: <a href="https://github.com/Cndinh3124/system-engineer-portfolio">system-engineer-portfolio</a> · Live demo: <a href="http://doanhoitdc.id.vn">doanhoitdc.id.vn</a></div>
-</header>
+  <a class="skip" href="#main">Bỏ qua điều hướng</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
 
-<h2>Summary</h2>
-<p>IT Specialist at RT Holdings managing the Cisco network for about 3,000 users, and Communications and Computer Networks student (GPA 8.62/10) with hands-on projects across Kubernetes, AWS, Terraform, Docker and Linux/Windows Server. Built a multi-AZ HA cluster on ECS Fargate with CI/CD, a self-built Kubernetes HA cluster that stayed up when a control-plane node was shut down, and a QR event check-in system running live on AWS. Seeking a Junior DevOps, Cloud or System Engineer role focused on reliable, automated and secure infrastructure.</p>
+  <header class="nav" id="nav">
+    <div class="wrap"><div class="nav-inner">
+      <a class="brand" href="#top" aria-label="Về đầu trang">
+        <img class="mark" src="assets/img/avatar.jpg" alt="Nguyễn Công Định" width="32" height="32">
+        <span class="brand-name">Công Định</span>
+      </a>
+      <nav aria-label="Điều hướng chính">
+        <a href="#about" data-vi="Giới thiệu" data-en="About">Giới thiệu</a>
+        <a href="#projects" data-vi="Dự án" data-en="Projects">Dự án</a>
+        <a href="#skills" data-vi="Kỹ năng" data-en="Skills">Kỹ năng</a>
+        <a href="#journey" data-vi="Hành trình" data-en="Journey">Hành trình</a>
+        <a href="#life" data-vi="Ngoài giờ" data-en="Off hours">Ngoài giờ</a>
+        <a href="#contact" data-vi="Liên hệ" data-en="Contact">Liên hệ</a>
+      </nav>
+      <div class="nav-right">
+        <div class="langsw" role="group" aria-label="Ngôn ngữ / Language">
+          <button type="button" data-l="vi" aria-pressed="true">VI</button>
+          <button type="button" data-l="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn sm" href="#contact"><span data-vi="Liên hệ" data-en="Contact">Liên hệ</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      </div>
+    </div></div>
+  </header>
 
-<h2>Technical Skills</h2>
-<ul class="skills">
-<li><b>Cloud (AWS):</b> EC2, VPC, ALB, Auto Scaling, ECS Fargate, RDS MySQL, S3, IAM, CloudWatch, Route 53, ACM</li>
-<li><b>IaC &amp; CI/CD:</b> Terraform, GitHub Actions, Jenkins (basic), n8n workflow automation</li>
-<li><b>Containers &amp; Kubernetes:</b> Kubernetes (kubeadm, multi-master HA, MetalLB), Docker, Docker Compose, Nginx</li>
-<li><b>Systems:</b> Linux (Ubuntu Server, systemd), Windows Server (AD DS, DNS, DHCP, GPO)</li>
-<li><b>Networking:</b> Cisco routers &amp; switches (IOS), VLAN, OSPF, BGP, TCP/IP, VPN, RADIUS</li>
-<li><b>Programming &amp; Databases:</b> Python (FastAPI), Node.js/TypeScript (NestJS), React, MySQL, PostgreSQL</li>
-</ul>
+  <main id="main">
+    <!-- HERO -->
+    <section id="top" class="hero">
+      <div class="arc" aria-hidden="true"></div>
+      <canvas id="net" class="net" aria-hidden="true"></canvas>
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="status up"><span class="pulse" aria-hidden="true"></span><span data-vi="Nguyễn Công Định · IT Specialist tại RT Holdings" data-en="Nguyen Cong Dinh · IT Specialist at RT Holdings">Nguyễn Công Định · IT Specialist tại RT Holdings</span></p>
+          <h1 class="up" data-html data-vi="Xây hạ tầng ổn định,<br>tự động hóa <em>quy trình lặp lại</em>." data-en="Building stable infrastructure,<br>automating <em>repetitive workflows</em>.">Xây hạ tầng ổn định,<br>tự động hóa <em>quy trình lặp lại</em>.</h1>
+          <p class="lede up" data-vi="Hiện mình quản trị hạ tầng mạng Cisco/Meraki cho 2 trong 6 cơ sở của RT Holdings (~3.000 thiết bị đầu cuối), dùng Python và Meraki API để đưa cấu hình mạng thành mã nguồn (Infrastructure as Code). Ngoài giờ làm việc, mình triển khai hạ tầng AWS bằng Terraform, vận hành cụm Kubernetes High Availability trên homelab và tự động hóa quy trình qua CI/CD — hướng tới vị trí DevOps Engineer."
+             data-en="I currently run the Cisco/Meraki network infrastructure for 2 of RT Holdings' 6 sites (~3,000 end devices), using Python and the Meraki API to turn network configuration into code (Infrastructure as Code). Outside work hours I provision AWS infrastructure with Terraform, run a highly available Kubernetes cluster in my homelab and automate delivery through CI/CD, aiming for a DevOps Engineer role.">Hiện mình quản trị hạ tầng mạng Cisco/Meraki cho 2 trong 6 cơ sở của RT Holdings (~3.000 thiết bị đầu cuối), dùng Python và Meraki API để đưa cấu hình mạng thành mã nguồn (Infrastructure as Code). Ngoài giờ làm việc, mình triển khai hạ tầng AWS bằng Terraform, vận hành cụm Kubernetes High Availability trên homelab và tự động hóa quy trình qua CI/CD — hướng tới vị trí DevOps Engineer.</p>
+          <p class="cta up">
+            <a class="btn" href="#projects"><span data-vi="Xem dự án" data-en="See projects">Xem dự án</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+            <a class="btn ghost" href="#contact"><span data-vi="Liên hệ với mình" data-en="Get in touch">Liên hệ với mình</span></a>
+          </p>
+          <p class="avail up"><span class="pulse" aria-hidden="true"></span><span data-vi="Sẵn sàng cho vị trí DevOps / Cloud Engineer · Có thể làm việc từ xa (Remote)" data-en="Open to DevOps / Cloud Engineer roles · Remote friendly">Sẵn sàng cho vị trí DevOps / Cloud Engineer · Có thể làm việc từ xa (Remote)</span></p>
+        </div>
 
-<h2>Work Experience</h2>
-<div class="entry">
-<div class="row"><span class="name">RT Holdings — IT Specialist</span><span class="date">09/2026 – Present</span></div>
-<ul>
-<li>Manage configuration of Cisco routers and switches across the company network (about 3,000 users).</li>
-<li>Act as the main point of contact for all network issues: diagnose, resolve and document incidents.</li>
-<li>Maintain VLANs, routing and access settings to keep the network stable and secure.</li>
-<li class="tech"><b>Tech:</b> Cisco IOS, Routing &amp; Switching, VLAN, TCP/IP, network troubleshooting, RADIUS, Google Workspace, n8n</li>
-</ul></div>
+        <figure class="term up" id="term">
+          <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><span class="mono">~/homelab</span></div>
+          <pre class="term-body" aria-hidden="true"><span class="ln cmd">kubectl get nodes</span>
+<span class="ln out dim">NAME        STATUS     ROLES</span>
+<span class="ln out ok">cp-01       Ready      control-plane</span>
+<span class="ln out ok">cp-02       Ready      control-plane</span>
+<span class="ln out bad">cp-03       NotReady   control-plane</span>
+<span class="ln out ok">worker-01   Ready      worker</span>
+<span class="ln out ok">worker-02   Ready      worker</span>
+<span class="ln cmd">terraform plan</span>
+<span class="ln out">No changes. Infrastructure is up-to-date.</span><span class="caret"></span></pre>
+          <figcaption class="mono" data-vi="Cụm Kubernetes tự dựng. Tắt thử node cp-03, cluster và các website vẫn hoạt động." data-en="Self-built Kubernetes cluster. With cp-03 switched off, the cluster and its websites kept running.">Cụm Kubernetes tự dựng. Tắt thử node cp-03, cluster và các website vẫn hoạt động.</figcaption>
+        </figure>
+      </div>
 
-<h2>Projects</h2>
-<div class="entry">
-<div class="row"><span class="name">Kubernetes High-Availability Cluster (kubeadm)</span><span class="date"></span></div>
-<div class="role">DevOps / Infrastructure Engineer (personal project)</div>
-<ul>
-<li>Built a self-managed Kubernetes cluster with kubeadm: 3 control-plane nodes and 2 worker nodes.</li>
-<li>Hosted multiple websites on the cluster, exposed through MetalLB load balancing.</li>
-<li>Tested failover by shutting down a control-plane node; the cluster and websites kept running.</li>
-<li class="tech"><b>Tech:</b> Kubernetes, kubeadm, MetalLB, Linux, Docker</li>
-</ul></div>
+      <div class="wrap">
+        <dl class="stats">
+          <div class="stat reveal">
+            <dt class="count" data-to="3000">3.000</dt>
+            <dd data-vi="thiết bị đầu cuối (xấp xỉ) đang vận hành, tại 2 trong 6 cơ sở" data-en="end devices (approx.) in operation, across 2 of 6 sites">thiết bị đầu cuối (xấp xỉ) đang vận hành, tại 2 trong 6 cơ sở</dd>
+          </div>
+          <div class="stat reveal">
+            <dt>CCNA</dt>
+            <dd>CCNA 200-301 · VNPro</dd>
+          </div>
+          <div class="stat reveal">
+            <dt class="count" data-to="5">5</dt>
+            <dd data-vi="node Kubernetes HA tự dựng trong homelab: 3 control-plane, 2 worker" data-en="self-built HA Kubernetes nodes in my homelab: 3 control-plane, 2 workers">node Kubernetes HA tự dựng trong homelab: 3 control-plane, 2 worker</dd>
+          </div>
+          <div class="stat reveal">
+            <dt class="count" data-to="8.62" data-dec="2">8,62</dt>
+            <dd data-vi="GPA thang 10, Truyền thông và Mạng máy tính" data-en="GPA out of 10, Communications and Computer Networks">GPA thang 10, Truyền thông và Mạng máy tính</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
 
-<div class="entry">
-<div class="row"><span class="name">WiFi Marketing Captive Portal with Google Workspace Authentication</span><span class="date"></span></div>
-<div class="role">Network &amp; System Engineer (in production at RT Holdings)</div>
-<ul>
-<li>Built a WiFi Marketing captive portal where staff sign in with their company Google Workspace accounts through RADIUS authentication.</li>
-<li class="tech"><b>Tech:</b> RADIUS, Google Workspace, captive portal, WiFi networking</li>
-</ul></div>
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee" data-items="Cisco · Meraki · Python · Terraform · AWS · ECS Fargate · Kubernetes · Docker · GitHub Actions · n8n · Linux · RADIUS · Nginx · MySQL"></div></div>
 
-<div class="entry">
-<div class="row"><span class="name">VPN Access Alerting with n8n</span><span class="date"></span></div>
-<div class="role">Automation Engineer (in production at RT Holdings)</div>
-<ul>
-<li>Built an n8n workflow that sends real-time email alerts whenever a user connects to the company VPN.</li>
-<li>Gives IT immediate visibility of VPN access without checking logs by hand.</li>
-<li class="tech"><b>Tech:</b> n8n, VPN, email alerting</li>
-</ul></div>
+    <!-- ABOUT -->
+    <section id="about" class="statement wrap">
+      <p id="statement" data-vi="Có sự cố mạng, mình là người được gọi đầu tiên. Mình tìm nguyên nhân, xử lý, rồi ghi lại để lần sau không ai phải đoán. Ngoài giờ, mình dựng cluster rồi tự tắt bớt node để xem nó có đứng vững không."
+         data-en="When the network breaks, I'm the first call. I find the root cause, fix it, then write it down so nobody has to guess next time. After hours, I build clusters and switch nodes off to see whether they hold.">Có sự cố mạng, mình là người được gọi đầu tiên. Mình tìm nguyên nhân, xử lý, rồi ghi lại để lần sau không ai phải đoán. Ngoài giờ, mình dựng cluster rồi tự tắt bớt node để xem nó có đứng vững không.</p>
+      <ul class="principles">
+        <li class="principle reveal">
+          <span class="num mono">01</span>
+          <h3 data-vi="Chẩn đoán, khắc phục &amp; tài liệu hóa" data-en="Diagnose, remediate &amp; document">Chẩn đoán, khắc phục &amp; tài liệu hóa</h3>
+          <p data-vi="Mỗi sự cố đều kết thúc bằng việc ghi lại nguyên nhân gốc rễ (Root Cause) và hướng xử lý, giúp team rút ngắn thời gian khắc phục khi sự cố lặp lại." data-en="Every incident ends with the root cause and the fix written down, so the team resolves a repeat faster.">Mỗi sự cố đều kết thúc bằng việc ghi lại nguyên nhân gốc rễ (Root Cause) và hướng xử lý, giúp team rút ngắn thời gian khắc phục khi sự cố lặp lại.</p>
+        </li>
+        <li class="principle reveal">
+          <span class="num mono">02</span>
+          <h3 data-vi="Kiểm thử chịu lỗi (failover test)" data-en="Failure testing (failover test)">Kiểm thử chịu lỗi (failover test)</h3>
+          <p data-vi="Chủ động tắt hẳn một control-plane node để kiểm chứng khả năng tự phục hồi của cụm và dịch vụ trước khi tin tưởng vào thiết kế." data-en="I deliberately shut a control-plane node down to verify that the cluster and services recover on their own before I trust the design.">Chủ động tắt hẳn một control-plane node để kiểm chứng khả năng tự phục hồi của cụm và dịch vụ trước khi tin tưởng vào thiết kế.</p>
+        </li>
+        <li class="principle reveal">
+          <span class="num mono">03</span>
+          <h3 data-vi="Tự động hóa từ hạ tầng đến giám sát" data-en="Automation from infrastructure to monitoring">Tự động hóa từ hạ tầng đến giám sát</h3>
+          <p data-vi="Dùng Terraform cấp phát hạ tầng, GitHub Actions cho CI/CD, Python quản lý mạng qua API và n8n tự động giám sát, cảnh báo bất thường." data-en="Terraform provisions infrastructure, GitHub Actions handles CI/CD, Python manages the network through its API, and n8n monitors and alerts on anomalies.">Dùng Terraform cấp phát hạ tầng, GitHub Actions cho CI/CD, Python quản lý mạng qua API và n8n tự động giám sát, cảnh báo bất thường.</p>
+        </li>
+      </ul>
+    </section>
 
-<div class="entry">
-<div class="row"><span class="name">TDC Student Union Web Systems</span><span class="date"></span></div>
-<div class="role">Developer &amp; System Administrator (volunteer)</div>
-<ul>
-<li>Developed the Student Union web systems in Node.js and deploy them on the college's Ubuntu Linux server.</li>
-<li>Systems run in production with real student data; I handle deployment, updates and server maintenance.</li>
-<li class="tech"><b>Tech:</b> Node.js, Linux (Ubuntu Server)</li>
-</ul></div>
+    <!-- PIPELINE -->
+    <section id="pipeline" class="wrap block">
+      <header class="sec-head reveal">
+        <p class="label" data-vi="Cách mình làm" data-en="How I work">Cách mình làm</p>
+        <h2 data-vi="Từ commit tới production, càng ít thao tác tay càng tốt." data-en="From commit to production, with as little manual work as possible.">Từ commit tới production, càng ít thao tác tay càng tốt.</h2>
+      </header>
+      <ol class="pipe-steps">
+          <li class="reveal"><span class="pipe-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6 3 12l5 6M16 6l5 6-5 6"/></svg></span><b data-vi="Code" data-en="Code">Code</b><span class="d" data-vi="Commit lên GitHub, review rồi merge vào main." data-en="Commit to GitHub, review, merge to main.">Commit lên GitHub, review rồi merge vào main.</span></li>
+          <li class="reveal"><span class="pipe-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 7v10l8 4 8-4V7z M4 7l8 4 8-4M12 11v10"/></svg></span><b data-vi="Build" data-en="Build">Build</b><span class="d" data-vi="GitHub Actions build Docker image." data-en="GitHub Actions builds the Docker image.">GitHub Actions build Docker image.</span></li>
+          <li class="reveal"><span class="pipe-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 20h16"/></svg></span><b data-vi="Deploy" data-en="Deploy">Deploy</b><span class="d" data-vi="Cập nhật ECS hoặc Kubernetes, Terraform giữ hạ tầng khớp với code." data-en="Update ECS or Kubernetes; Terraform keeps infra matching code.">Cập nhật ECS hoặc Kubernetes, Terraform giữ hạ tầng khớp với code.</span></li>
+          <li class="reveal"><span class="pipe-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span><b data-vi="Giám sát" data-en="Monitor">Giám sát</b><span class="d" data-vi="Health check, CloudWatch và cảnh báo email." data-en="Health checks, CloudWatch and email alerts.">Health check, CloudWatch và cảnh báo email.</span></li>
+      </ol>
+    </section>
 
-<div class="entry">
-<div class="row"><span class="name">QR Event Check-in with AI Anomaly Detection · <a href="https://github.com/Cndinh3124/QRcode_GPS">GitHub</a></span><span class="date">09/2026 – 10/2026</span></div>
-<div class="role">Full-stack &amp; Deployment Engineer (personal project, live in production)</div>
-<ul>
-<li>Built a QR + GPS event check-in system: NestJS + TypeORM + MySQL backend with JWT auth and role-based access; React + Vite + Ant Design frontend.</li>
-<li>Added a Python FastAPI service using scikit-learn Isolation Forest to flag unusual check-ins; jobs run in the background with retries so check-in never waits on the model.</li>
-<li>Deployed on AWS with Terraform: VPC, EC2, RDS MySQL, ALB with ACM HTTPS certificate, Route 53 records; Nginx reverse proxy in front.</li>
-<li class="tech"><b>Tech:</b> NestJS, React, TypeScript, MySQL, Python, scikit-learn, Terraform, AWS, Nginx, Docker</li>
-</ul></div>
+    <!-- PROJECTS -->
+    <section id="projects" class="wrap block">
+      <header class="sec-head reveal">
+        <p class="label" data-vi="Dự án" data-en="Projects">Dự án</p>
+        <h2 data-vi="Chạy thật, thử cho sập, ghi lại đầy đủ." data-en="Running for real, tested to failure, fully written down.">Chạy thật, thử cho sập, ghi lại đầy đủ.</h2>
+      </header>
 
-<div class="entry">
-<div class="row"><span class="name">High-Availability Web Cluster on AWS · <a href="https://github.com/Cndinh3124/ha-cluster-aws">GitHub</a> · <a href="http://doanhoitdc.id.vn">Live</a></span><span class="date">05/2026 – 06/2026</span></div>
-<div class="role">Cloud Engineer (student project)</div>
-<ul>
-<li>Ran a PHP 8.2 web app as two ECS Fargate tasks in two Availability Zones behind an Application Load Balancer.</li>
-<li>Used ALB health checks to reroute traffic away from a failed task (target failover under 30 seconds).</li>
-<li>Placed tasks in private subnets with RDS MySQL 8.0 (7-day automated backups) inside a custom VPC.</li>
-<li>Automated deployment with GitHub Actions: build Docker image, push, update the ECS service on every push to main.</li>
-<li class="tech"><b>Tech:</b> AWS ECS Fargate, ALB, RDS, VPC, Docker, GitHub Actions</li>
-</ul></div>
+      <div class="projects">
+        <article class="proj feature reveal">
+          <div class="shot" data-img="assets/img/qr-checkin.svg"></div>
+          <div class="proj-body">
+            <p class="tag live" data-vi="Đang chạy thật" data-en="Live">Đang chạy thật</p>
+            <h3>QR Event Check-in</h3>
+            <p class="desc" data-vi="Hệ thống điểm danh sự kiện bằng QR và GPS, có mô hình AI đánh dấu các lượt check-in bất thường. Đang chạy thật trên AWS."
+               data-en="An event check-in system using QR and GPS, with an AI model flagging unusual check-ins. Running live on AWS.">Hệ thống điểm danh sự kiện bằng QR và GPS, có mô hình AI đánh dấu các lượt check-in bất thường. Đang chạy thật trên AWS.</p>
+            <ul>
+              <li data-vi="Backend NestJS và MySQL, phân quyền bằng JWT; frontend React." data-en="NestJS and MySQL backend with JWT roles; React frontend.">Backend NestJS và MySQL, phân quyền bằng JWT; frontend React.</li>
+              <li data-vi="Dịch vụ FastAPI chạy mô hình Isolation Forest xử lý bất đồng bộ (async), giúp phát hiện check-in bất thường mà không làm trễ trải nghiệm người dùng." data-en="A FastAPI service running an Isolation Forest model asynchronously, flagging unusual check-ins without slowing down the user experience.">Dịch vụ FastAPI chạy mô hình Isolation Forest xử lý bất đồng bộ (async), giúp phát hiện check-in bất thường mà không làm trễ trải nghiệm người dùng.</li>
+              <li data-vi="Hạ tầng AWS viết bằng Terraform: VPC, EC2, RDS, ALB với chứng chỉ HTTPS (ACM), Route 53; Nginx làm reverse proxy phía trước." data-en="AWS infrastructure written in Terraform: VPC, EC2, RDS, ALB with an ACM HTTPS certificate, Route 53; Nginx as the reverse proxy in front.">Hạ tầng AWS viết bằng Terraform: VPC, EC2, RDS, ALB với chứng chỉ HTTPS (ACM), Route 53; Nginx làm reverse proxy phía trước.</li>
+            </ul>
+            <p class="stack" data-chips>Terraform · AWS · NestJS · React · Python</p>
+            <p class="links"><a class="link" href="https://github.com/Cndinh3124/QRcode_GPS" target="_blank" rel="noopener">GitHub</a></p>
+          </div>
+        </article>
 
-<div class="entry">
-<div class="name">Other Projects</div>
-<ul>
-<li><b>AWS Auto Scaling Architecture</b> (<a href="https://github.com/Cndinh3124/aws-autoscaling-system">GitHub</a>): PHP + MySQL app on EC2 behind an ELB with an Auto Scaling Group, CPU-based scaling policies and CloudWatch alarms, load-tested.</li>
-<li><b>Docker Multi-Website System</b> (<a href="https://github.com/Cndinh3124/docker-multi-website-system">GitHub</a>): two PHP sites and a shared MySQL database on Docker Compose, routed by domain through Nginx and dnsmasq.</li>
-<li><b>Linux Web Deployment</b> (<a href="https://github.com/Cndinh3124/linux-web-server">GitHub</a>): Nginx/Apache, PHP-FPM and MySQL/MariaDB on Ubuntu Server, managed with systemd.</li>
-<li><b>Enterprise System Design</b> (<a href="https://github.com/Cndinh3124/windows-server-infrastructure">GitHub</a>): simulated enterprise network on Windows Server and Linux with AD DS, GPO, DHCP, DNS, VPN and mail.</li>
-</ul></div>
+        <article class="proj half reveal">
+          <div class="shot" data-img="assets/img/ha-aws.svg"></div>
+          <div class="proj-body">
+            <p class="tag" data-vi="Cloud · 2 Availability Zone" data-en="Cloud · 2 AZs">Cloud · 2 Availability Zone</p>
+            <h3>HA Web Cluster on AWS</h3>
+            <p class="desc" data-vi="Web app chạy trên ECS Fargate ở hai Availability Zone. Một bên hỏng thì bên kia gánh tiếp, người dùng gần như không nhận ra."
+               data-en="A web app on ECS Fargate across two Availability Zones. If one side fails, the other takes over and users barely notice.">Web app chạy trên ECS Fargate ở hai Availability Zone. Một bên hỏng thì bên kia gánh tiếp, người dùng gần như không nhận ra.</p>
+            <ul>
+              <li data-vi="Kiến trúc Multi-AZ trên ECS Fargate; ALB health check tự động điều hướng lưu lượng (failover) trong dưới 30 giây khi một task gặp sự cố, giữ dịch vụ luôn sẵn sàng." data-en="Multi-AZ architecture on ECS Fargate; ALB health checks automatically fail traffic over in under 30 seconds when a task fails, keeping the service available.">Kiến trúc Multi-AZ trên ECS Fargate; ALB health check tự động điều hướng lưu lượng (failover) trong dưới 30 giây khi một task gặp sự cố, giữ dịch vụ luôn sẵn sàng.</li>
+              <li data-vi="Task nằm trong private subnet; RDS MySQL tự động backup 7 ngày." data-en="Tasks sit in private subnets; RDS MySQL keeps 7 days of automated backups.">Task nằm trong private subnet; RDS MySQL tự động backup 7 ngày.</li>
+              <li data-vi="Mỗi lần push lên main, GitHub Actions build image và cập nhật ECS." data-en="Every push to main, GitHub Actions builds the image and updates ECS.">Mỗi lần push lên main, GitHub Actions build image và cập nhật ECS.</li>
+            </ul>
+            <p class="stack" data-chips>ECS Fargate · ALB · RDS · Docker · GitHub Actions</p>
+            <p class="links">
+              <a class="link" href="https://github.com/Cndinh3124/ha-cluster-aws" target="_blank" rel="noopener">GitHub</a>
+              <a class="link" href="http://doanhoitdc.id.vn" target="_blank" rel="noopener">Live</a>
+            </p>
+          </div>
+        </article>
 
-<h2>Education</h2>
-<div class="entry">
-<div class="row"><span class="name">Thu Duc College of Technology</span><span class="date">2024 – 2026</span></div>
-<p>Communications and Computer Networks · GPA 8.62/10</p>
-</div>
+        <article class="proj half reveal">
+          <div class="shot" data-img="assets/img/k8s-cluster.svg"></div>
+          <div class="proj-body">
+            <p class="tag" data-vi="Homelab · 5 node" data-en="Homelab · 5 nodes">Homelab · 5 node</p>
+            <h3>Kubernetes HA Cluster</h3>
+            <p class="desc" data-vi="Tự triển khai cụm Kubernetes HA 5 node (3 control-plane, 2 worker) trong homelab bằng kubeadm và MetalLB; đã kiểm thử thực tế việc tắt hẳn 1 control-plane node mà hệ thống vẫn phục vụ ổn định."
+               data-en="A self-built 5-node HA Kubernetes cluster (3 control-plane, 2 worker) in my homelab using kubeadm and MetalLB; tested by shutting down one control-plane node, with the system continuing to serve normally.">Tự triển khai cụm Kubernetes HA 5 node (3 control-plane, 2 worker) trong homelab bằng kubeadm và MetalLB; đã kiểm thử thực tế việc tắt hẳn 1 control-plane node mà hệ thống vẫn phục vụ ổn định.</p>
+            <ul>
+              <li data-vi="Chạy nhiều website, cân bằng tải bằng MetalLB." data-en="Hosts several websites, load-balanced with MetalLB.">Chạy nhiều website, cân bằng tải bằng MetalLB.</li>
+            </ul>
+            <p class="stack" data-chips>Kubernetes · kubeadm · MetalLB · Linux</p>
+          </div>
+        </article>
 
-<h2>Certifications</h2>
-<ul class="two">
-<li>Cisco Certified Network Associate (CCNA)</li>
-<li>Apply AI at Work — Pathway Completion</li>
-<li>Agents and Workflows</li>
-<li>AI Foundations</li>
-<li>Applied AI Foundations</li>
-<li>AI for Educators</li>
-<li>English B1</li>
-<li>Elementary Office Informatics</li>
-<li>Elementary Political Theory</li>
-</ul>
+        <article class="proj half reveal">
+          <div class="shot" data-img="assets/img/net-automation.svg"></div>
+          <div class="proj-body">
+            <p class="tag live" data-vi="Đang chạy tại RT Holdings" data-en="Live at RT Holdings">Đang chạy tại RT Holdings</p>
+            <h3>Network Automation (SDN)</h3>
+            <p class="desc" data-vi="Server Linux chạy Python tích hợp Meraki API, quản lý và tự động hóa cấu hình mạng công ty theo hướng network as code (SDN)."
+               data-en="A Linux server running Python integrated with the Meraki API to manage and automate the company network's configuration as code (SDN).">Server Linux chạy Python tích hợp Meraki API, quản lý và tự động hóa cấu hình mạng công ty theo hướng network as code (SDN).</p>
+            <p class="stack" data-chips>Python · Meraki API · Linux · SDN</p>
+          </div>
+        </article>
 
-<h2>Leadership &amp; Activities</h2>
-<ul>
-<li><b>President</b>, Student Union – Thu Duc College of Technology (07/2024 – 09/2026): led all college-level student union programs; managed people and resources for volunteer campaigns.</li>
-<li><b>Executive Committee Member</b>, Vietnam National Union of Students – Central Committee (07/2024 – present)</li>
-<li><b>Executive Committee Member</b>, Vietnam Student Union – Ho Chi Minh City (09/2025 – 10/2026): coordinated city-level programs across universities and colleges.</li>
-<li><b>Standing Committee Member</b>, Youth Union – Thu Duc College of Technology (06/2024 – present)</li>
-</ul>
+        <article class="proj half reveal">
+          <div class="shot" data-img="assets/img/wifi-portal.svg"></div>
+          <div class="proj-body">
+            <p class="tag live" data-vi="Đang chạy tại RT Holdings" data-en="Live at RT Holdings">Đang chạy tại RT Holdings</p>
+            <h3>WiFi Captive Portal</h3>
+            <p class="desc" data-vi="Người dùng đăng nhập WiFi bằng tài khoản Google Workspace qua captive portal (pfSense). Xác thực bằng FreeRADIUS trên một server Linux riêng do mình vận hành, nên mỗi phiên WiFi đều gắn với một tài khoản."
+               data-en="Users sign in to WiFi with their Google Workspace accounts through a captive portal (pfSense). Authentication runs on FreeRADIUS on a dedicated Linux server I operate, so every WiFi session maps to an account.">Người dùng đăng nhập WiFi bằng tài khoản Google Workspace qua captive portal (pfSense). Xác thực bằng FreeRADIUS trên một server Linux riêng do mình vận hành, nên mỗi phiên WiFi đều gắn với một tài khoản.</p>
+            <p class="stack" data-chips>pfSense · FreeRADIUS · Linux · Google Workspace</p>
+          </div>
+        </article>
 
-<h2>Honors &amp; Awards</h2>
-<ul>
-<li>Certificate of Merit, Vietnam National Union of Students – Central Committee (2024–2025)</li>
-<li>Certificate of Merit, Vietnam Student Union – Ho Chi Minh City</li>
-<li>Exemplary Youth Union &amp; Student Union Officer, Thu Duc College of Technology</li>
-<li>Certificate of Merit, People’s Committee of Tan Phuoc Commune – Green Summer Campaign (2024)</li>
-<li>Completed Spring Volunteer (17th–19th) and Green Summer (31st–32nd) campaigns, 2024–2026</li>
-</ul>
+        <article class="proj half reveal">
+          <div class="shot" data-img="assets/img/vpn-alert.svg"></div>
+          <div class="proj-body">
+            <p class="tag live" data-vi="Đang chạy tại RT Holdings" data-en="Live at RT Holdings">Đang chạy tại RT Holdings</p>
+            <h3 data-vi="Hệ thống giám sát &amp; cảnh báo VPN tự động" data-en="Automated VPN monitoring &amp; alerting">Hệ thống giám sát &amp; cảnh báo VPN tự động</h3>
+            <p class="desc" data-vi="Xây dựng workflow trên n8n quét mạng Meraki định kỳ 15 phút/lần trên 2 cơ sở để phát hiện thiết bị dùng VPN/proxy, gửi cảnh báo qua Telegram kèm luồng phê duyệt trước khi tự động gửi email nhắc nhở người dùng."
+               data-en="An n8n workflow scans the Meraki network every 15 minutes across 2 sites to detect devices using a VPN/proxy, sends alerts through Telegram with an approval step before automatically emailing a reminder to the user.">Xây dựng workflow trên n8n quét mạng Meraki định kỳ 15 phút/lần trên 2 cơ sở để phát hiện thiết bị dùng VPN/proxy, gửi cảnh báo qua Telegram kèm luồng phê duyệt trước khi tự động gửi email nhắc nhở người dùng.</p>
+            <p class="stack" data-chips>n8n · Cisco Meraki · VPN detection · Telegram · Email</p>
+          </div>
+        </article>
 
-</body></html>
+        <article class="proj half reveal">
+          <div class="shot" data-img="assets/img/tdc-web.svg"></div>
+          <div class="proj-body">
+            <p class="tag live" data-vi="Tình nguyện · có dữ liệu thật" data-en="Volunteer · real data">Tình nguyện · có dữ liệu thật</p>
+            <h3 data-vi="Web Hội Sinh viên TDC" data-en="TDC Student Union web">Web Hội Sinh viên TDC</h3>
+            <p class="desc" data-vi="Mình tự viết bằng Node.js và triển khai trên server Ubuntu của trường, chạy với dữ liệu thật. Mình phụ trách cả deploy, cập nhật và bảo trì."
+               data-en="Written by me in Node.js and deployed on the college's Ubuntu server with real data. I handle deployment, updates and maintenance.">Mình tự viết bằng Node.js và triển khai trên server Ubuntu của trường, chạy với dữ liệu thật. Mình phụ trách cả deploy, cập nhật và bảo trì.</p>
+            <p class="stack" data-chips>Node.js · Ubuntu Server</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="others reveal">
+        <h3 class="label" data-vi="Dự án khác" data-en="More projects">Dự án khác</h3>
+        <ul class="olist">
+          <li><a href="https://github.com/Cndinh3124/aws-autoscaling-system" target="_blank" rel="noopener"><b>AWS Auto Scaling</b><span data-vi="EC2, ELB và Auto Scaling Group scale theo CPU, có cảnh báo CloudWatch và đã test tải." data-en="EC2, ELB and an Auto Scaling Group scaling on CPU, with CloudWatch alarms and load tests.">EC2, ELB và Auto Scaling Group scale theo CPU, có cảnh báo CloudWatch và đã test tải.</span><i aria-hidden="true">↗</i></a></li>
+          <li><a href="https://github.com/Cndinh3124/docker-multi-website-system" target="_blank" rel="noopener"><b>Docker Multi-Website</b><span data-vi="Hai site PHP dùng chung MySQL trên Docker Compose, định tuyến theo tên miền qua Nginx và dnsmasq." data-en="Two PHP sites sharing MySQL on Docker Compose, routed by domain through Nginx and dnsmasq.">Hai site PHP dùng chung MySQL trên Docker Compose, định tuyến theo tên miền qua Nginx và dnsmasq.</span><i aria-hidden="true">↗</i></a></li>
+          <li><a href="https://github.com/Cndinh3124/windows-server-infrastructure" target="_blank" rel="noopener"><b>Enterprise System Design</b><span data-vi="Mô phỏng mạng doanh nghiệp: AD DS, GPO, DHCP, DNS, VPN và mail trên Windows Server và Linux." data-en="A simulated enterprise network: AD DS, GPO, DHCP, DNS, VPN and mail on Windows Server and Linux.">Mô phỏng mạng doanh nghiệp: AD DS, GPO, DHCP, DNS, VPN và mail trên Windows Server và Linux.</span><i aria-hidden="true">↗</i></a></li>
+          <li><a href="https://github.com/Cndinh3124/linux-web-server" target="_blank" rel="noopener"><b>Linux Web Deployment</b><span data-vi="Nginx hoặc Apache, PHP-FPM và MySQL/MariaDB trên Ubuntu Server, quản lý bằng systemd." data-en="Nginx or Apache, PHP-FPM and MySQL/MariaDB on Ubuntu Server, managed with systemd.">Nginx hoặc Apache, PHP-FPM và MySQL/MariaDB trên Ubuntu Server, quản lý bằng systemd.</span><i aria-hidden="true">↗</i></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="wrap block">
+      <header class="sec-head reveal">
+        <p class="label" data-vi="Kỹ năng" data-en="Skills">Kỹ năng</p>
+        <h2 data-vi="Từ cổng switch tới cluster trên cloud." data-en="From switch ports to clusters in the cloud.">Từ cổng switch tới cluster trên cloud.</h2>
+      </header>
+      <div class="skills">
+        <div class="skill reveal">
+          <h3>Cloud · AWS</h3>
+          <p data-chips>EC2 · VPC · ALB · Auto Scaling · ECS Fargate · RDS · S3 · IAM · CloudWatch · Route 53</p>
+        </div>
+        <div class="skill reveal">
+          <h3>IaC &amp; CI/CD</h3>
+          <p data-chips>Terraform · GitHub Actions · Jenkins · n8n</p>
+        </div>
+        <div class="skill reveal">
+          <h3>Containers</h3>
+          <p data-chips>Kubernetes (kubeadm, HA, MetalLB) · Docker · Compose · Nginx</p>
+        </div>
+        <div class="skill reveal">
+          <h3>Networking <span class="badge">CCNA</span></h3>
+          <p data-chips>Cisco IOS · Cisco Meraki (API) · SDN · Routing &amp; Switching · VLAN · OSPF · BGP · TCP/IP · VPN · RADIUS</p>
+        </div>
+        <div class="skill reveal">
+          <h3 data-vi="Hệ thống" data-en="Systems">Hệ thống</h3>
+          <p data-chips>Linux servers · Ubuntu Server · systemd · Windows Server · AD DS · DNS · DHCP · GPO</p>
+        </div>
+        <div class="skill reveal">
+          <h3 data-vi="Lập trình &amp; CSDL" data-en="Code &amp; databases">Lập trình &amp; CSDL</h3>
+          <p data-chips>Python (FastAPI, Meraki API) · Node.js / TypeScript (NestJS) · React · MySQL · PostgreSQL</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section id="journey" class="wrap block">
+      <header class="sec-head reveal">
+        <p class="label" data-vi="Hành trình" data-en="Journey">Hành trình</p>
+        <h2 data-vi="Học mạng, rồi giữ mạng cho cả công ty." data-en="Studied networks, then kept one running.">Học mạng, rồi giữ mạng cho cả công ty.</h2>
+      </header>
+      <ol class="timeline">
+        <li class="reveal">
+          <span class="when" data-vi="09/2026 – nay" data-en="09/2026 – now">09/2026 – nay</span>
+          <div>
+            <h3>IT Specialist · RT Holdings</h3>
+            <p data-vi="Vận hành mạng cho 2 trong 6 cơ sở của công ty (khoảng 3.000 trên 8.000 thiết bị đầu cuối). Quản lý router, switch Cisco và hệ thống Meraki; duy trì VLAN, định tuyến, chính sách truy cập; là đầu mối xử lý sự cố mạng. Vận hành 2 server Linux: một chạy RADIUS cho WiFi, một chạy SDN (Python + Meraki API) để quản lý mạng bằng code."
+               data-en="Running the network for 2 of the company's 6 sites (about 3,000 of 8,000 end devices). Managing Cisco routers, switches and the Meraki platform; maintaining VLANs, routing and access policies; and acting as the point of contact for network incidents. Operating 2 Linux servers: one running RADIUS for WiFi, one running SDN (Python + Meraki API) to manage the network as code.">Vận hành mạng cho 2 trong 6 cơ sở của công ty (khoảng 3.000 trên 8.000 thiết bị đầu cuối). Quản lý router, switch Cisco và hệ thống Meraki; duy trì VLAN, định tuyến, chính sách truy cập; là đầu mối xử lý sự cố mạng. Vận hành 2 server Linux: một chạy RADIUS cho WiFi, một chạy SDN (Python + Meraki API) để quản lý mạng bằng code.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="when">2024 – 2027</span>
+          <div>
+            <h3 data-vi="Cao đẳng Công nghệ Thủ Đức" data-en="Thu Duc College of Technology">Cao đẳng Công nghệ Thủ Đức</h3>
+            <p data-vi="Ngành Truyền thông và Mạng máy tính, GPA 8,62/10." data-en="Communications and Computer Networks, GPA 8.62/10.">Ngành Truyền thông và Mạng máy tính, GPA 8,62/10.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="when" data-vi="Chứng chỉ" data-en="Certifications">Chứng chỉ</span>
+          <div>
+            <h3>CCNA 200-301 · VNPro</h3>
+            <p data-vi="OpenAI Academy: AI Foundations, Applied AI Foundations, Agents and Workflows, Apply AI at Work. Tiếng Anh: B1." data-en="OpenAI Academy: AI Foundations, Applied AI Foundations, Agents and Workflows, Apply AI at Work. English: B1.">OpenAI Academy: AI Foundations, Applied AI Foundations, Agents and Workflows, Apply AI at Work. Tiếng Anh: B1.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- LEADERSHIP -->
+    <section class="band">
+      <div class="wrap block">
+        <header class="sec-head reveal">
+          <p class="label" data-vi="Ngoài kỹ thuật" data-en="Beyond tech">Ngoài kỹ thuật</p>
+          <h2 data-vi="Điều phối, làm việc nhóm và quản lý áp lực: những kỹ năng mình học được từ công tác Đoàn – Hội, từ trường đến Trung ương." data-en="Coordination, teamwork and handling pressure: skills I learned in Youth Union and Student Union work, from campus to the national level.">Điều phối, làm việc nhóm và quản lý áp lực: những kỹ năng mình học được từ công tác Đoàn – Hội, từ trường đến Trung ương.</h2>
+        </header>
+        <div class="roles">
+          <div class="role reveal">
+            <span class="when">07/2024 – nay</span>
+            <h3 data-vi="Ủy viên Ban Chấp hành Trung ương" data-en="Central Executive Committee Member">Ủy viên Ban Chấp hành Trung ương</h3>
+            <p data-vi="Hội Sinh viên Việt Nam" data-en="Vietnam National Union of Students">Hội Sinh viên Việt Nam</p>
+          </div>
+          <div class="role reveal">
+            <span class="when">07/2024 – 09/2026</span>
+            <h3 data-vi="Chủ tịch Hội Sinh viên trường" data-en="Student Union President">Chủ tịch Hội Sinh viên trường</h3>
+            <p data-vi="Cao đẳng Công nghệ Thủ Đức. Phụ trách các chương trình cấp trường, điều phối người và nguồn lực cho các chiến dịch tình nguyện." data-en="Thu Duc College of Technology. Led college-level programs and coordinated people and resources for volunteer campaigns.">Cao đẳng Công nghệ Thủ Đức. Phụ trách các chương trình cấp trường, điều phối người và nguồn lực cho các chiến dịch tình nguyện.</p>
+          </div>
+          <div class="role reveal">
+            <span class="when">09/2025 – 10/2026</span>
+            <h3 data-vi="Ủy viên BCH Hội Sinh viên TP.HCM" data-en="HCMC Student Union Executive Member">Ủy viên BCH Hội Sinh viên TP.HCM</h3>
+            <p data-vi="Điều phối chương trình cấp thành phố giữa các trường đại học, cao đẳng." data-en="Coordinated city-level programs across universities and colleges.">Điều phối chương trình cấp thành phố giữa các trường đại học, cao đẳng.</p>
+          </div>
+          <div class="role reveal">
+            <span class="when">06/2024 – nay</span>
+            <h3 data-vi="Ủy viên Ban Thường vụ Đoàn trường" data-en="Youth Union Standing Committee">Ủy viên Ban Thường vụ Đoàn trường</h3>
+            <p data-vi="Cao đẳng Công nghệ Thủ Đức" data-en="Thu Duc College of Technology">Cao đẳng Công nghệ Thủ Đức</p>
+          </div>
+        </div>
+        <h3 class="label reveal" style="margin-top:36px" data-vi="Khen thưởng · 6 bằng khen, 8 giấy khen" data-en="Recognition · 6 certificates of merit, 8 commendations">Khen thưởng · 6 bằng khen, 8 giấy khen</h3>
+        <ul class="awards reveal">
+          <li data-vi="Bằng khen Trung ương Hội Sinh viên Việt Nam: thành tích xuất sắc trong công tác Hội và phong trào sinh viên nhiệm kỳ 2023–2025 (2026)" data-en="Certificate of Merit, Vietnam National Union of Students (Central Committee): outstanding achievement in Student Union work and student movements, 2023–2025 term (2026)">Bằng khen Trung ương Hội Sinh viên Việt Nam: thành tích xuất sắc trong công tác Hội và phong trào sinh viên nhiệm kỳ 2023–2025 (2026)</li>
+          <li data-vi="Giấy khen: Thanh niên Cao đẳng Công nghệ Thủ Đức làm theo lời Bác (2026)" data-en="Certificate of Commendation: Youth Following Uncle Ho's Example, Thu Duc College of Technology (2026)">Giấy khen: Thanh niên Cao đẳng Công nghệ Thủ Đức làm theo lời Bác (2026)</li>
+          <li data-vi="Bằng khen: Công tác Hội và phong trào sinh viên nhiệm kỳ 2023–2025 (2025)" data-en="Certificate of Merit: Student Union work and student movements, 2023–2025 term (2025)">Bằng khen: Công tác Hội và phong trào sinh viên nhiệm kỳ 2023–2025 (2025)</li>
+          <li data-vi="Bằng khen: Công tác Hội và phong trào sinh viên năm học 2024–2025 (2025)" data-en="Certificate of Merit: Student Union work and student movements, 2024–2025 academic year (2025)">Bằng khen: Công tác Hội và phong trào sinh viên năm học 2024–2025 (2025)</li>
+          <li data-vi="Bằng khen: Chiến dịch tình nguyện Mùa hè xanh lần thứ 32 (2025)" data-en="Certificate of Merit: Green Summer volunteer campaign, 32nd edition (2025)">Bằng khen: Chiến dịch tình nguyện Mùa hè xanh lần thứ 32 (2025)</li>
+          <li data-vi="Giấy khen: Thanh niên Cao đẳng Công nghệ Thủ Đức làm theo lời Bác (2025)" data-en="Certificate of Commendation: Youth Following Uncle Ho's Example, Thu Duc College of Technology (2025)">Giấy khen: Thanh niên Cao đẳng Công nghệ Thủ Đức làm theo lời Bác (2025)</li>
+          <li data-vi="Giấy khen: Chiến dịch Xuân tình nguyện lần thứ 17 (2025)" data-en="Certificate of Commendation: Spring Volunteer campaign, 17th edition (2025)">Giấy khen: Chiến dịch Xuân tình nguyện lần thứ 17 (2025)</li>
+          <li data-vi="Bằng khen: Chiến dịch Xuân tình nguyện lần thứ 17 (2025)" data-en="Certificate of Merit: Spring Volunteer campaign, 17th edition (2025)">Bằng khen: Chiến dịch Xuân tình nguyện lần thứ 17 (2025)</li>
+          <li data-vi="Giấy khen: Đảng viên hoàn thành xuất sắc nhiệm vụ (2025)" data-en="Certificate of Commendation: Party member who excellently completed assigned duties (2025)">Giấy khen: Đảng viên hoàn thành xuất sắc nhiệm vụ (2025)</li>
+          <li data-vi="Giấy khen: Công tác Đoàn – Hội và phong trào thanh niên, sinh viên năm học 2023–2024 (2024)" data-en="Certificate of Commendation: Youth Union and Student Union work and youth and student movements, 2023–2024 academic year (2024)">Giấy khen: Công tác Đoàn – Hội và phong trào thanh niên, sinh viên năm học 2023–2024 (2024)</li>
+          <li data-vi="Bằng khen: Chiến dịch tình nguyện Mùa hè xanh lần thứ 31 (2024)" data-en="Certificate of Merit: Green Summer volunteer campaign, 31st edition (2024)">Bằng khen: Chiến dịch tình nguyện Mùa hè xanh lần thứ 31 (2024)</li>
+          <li data-vi="Giấy khen UBND xã Tân Phước: thành tích Chiến dịch Mùa hè xanh (2024)" data-en="Certificate of Commendation, Tan Phuoc Commune People's Committee: Green Summer campaign achievements (2024)">Giấy khen UBND xã Tân Phước: thành tích Chiến dịch Mùa hè xanh (2024)</li>
+          <li data-vi="Giấy khen: Thanh niên Cao đẳng Công nghệ Thủ Đức làm theo lời Bác (2024)" data-en="Certificate of Commendation: Youth Following Uncle Ho's Example, Thu Duc College of Technology (2024)">Giấy khen: Thanh niên Cao đẳng Công nghệ Thủ Đức làm theo lời Bác (2024)</li>
+          <li data-vi="Giấy khen: Cán bộ Đoàn – Hội tiêu biểu cấp trường, năm học 2023–2024 (2024)" data-en="Certificate of Commendation: Exemplary Youth Union and Student Union officer at college level, 2023–2024 (2024)">Giấy khen: Cán bộ Đoàn – Hội tiêu biểu cấp trường, năm học 2023–2024 (2024)</li>
+        </ul>
+        <p class="reveal" style="margin-top:20px;color:var(--muted);font-size:15px" data-vi="Đã tham gia các chiến dịch Xuân tình nguyện lần 17–19 và Mùa hè xanh lần 31–32." data-en="Took part in the Spring Volunteer 17th–19th and Green Summer 31st–32nd campaigns.">Đã tham gia các chiến dịch Xuân tình nguyện lần 17–19 và Mùa hè xanh lần 31–32.</p>
+      </div>
+    </section>
+
+    <!-- OFF HOURS -->
+    <section id="life" class="wrap block">
+      <header class="sec-head reveal">
+        <p class="label" data-vi="Ngoài giờ" data-en="Off hours">Ngoài giờ</p>
+        <h2 data-vi="Khi không ngồi trước console, mình chạy ra sân hoặc ngồi với một cuốn sách." data-en="Away from the console, I'm on a badminton court or deep in a book.">Khi không ngồi trước console, mình chạy ra sân hoặc ngồi với một cuốn sách.</h2>
+      </header>
+      <div class="life">
+        <a class="life-card reveal" href="https://www.tiktok.com/@dinnnh_" target="_blank" rel="noopener">
+          <span class="net-name mono">TikTok · @dinnnh_</span>
+          <strong data-vi="54,4K" data-en="54.4K">54,4K</strong>
+          <span data-vi="lượt thích, 1.172 người theo dõi" data-en="likes, 1,172 followers">lượt thích, 1.172 người theo dõi</span>
+          <i class="go" aria-hidden="true">↗</i>
+        </a>
+        <a class="life-card reveal" href="https://www.facebook.com/cndinh0312" target="_blank" rel="noopener">
+          <span class="net-name mono">Facebook · Digital creator</span>
+          <strong>862</strong>
+          <span data-vi="người theo dõi các bài viết về cuộc sống, mùa và con người" data-en="followers reading my notes on life, seasons and people">người theo dõi các bài viết về cuộc sống, mùa và con người</span>
+          <i class="go" aria-hidden="true">↗</i>
+        </a>
+        <div class="life-card court reveal" data-img="assets/img/badminton.svg">
+          <span class="net-name mono" data-vi="Sân cầu lông" data-en="On court">Sân cầu lông</span>
+          <strong data-vi="Cầu lông" data-en="Badminton">Cầu lông</strong>
+          <span data-vi="Cách mình xả đầu sau một ngày xử lý sự cố mạng. Trên sân chỉ có một quả cầu và hai người, không có alert nào." data-en="How I reset after a day of network incidents. On court there's one shuttlecock and two players, and no alerts.">Cách mình xả đầu sau một ngày xử lý sự cố mạng. Trên sân chỉ có một quả cầu và hai người, không có alert nào.</span>
+        </div>
+        <div class="life-card read reveal">
+          <span class="net-name mono" data-vi="Góc đọc" data-en="Reading">Góc đọc</span>
+          <strong data-vi="Đọc sách" data-en="Reading">Đọc sách</strong>
+          <span data-vi="Mình đọc để giữ nhịp học đều đặn và nhìn vấn đề từ nhiều phía hơn. Với công việc vận hành, đó là thói quen giúp mình bình tĩnh khi hệ thống có chuyện." data-en="I read to keep a steady learning rhythm and see problems from more than one side. In operations work, it's a habit that keeps me calm when a system acts up.">Mình đọc để giữ nhịp học đều đặn và nhìn vấn đề từ nhiều phía hơn. Với công việc vận hành, đó là thói quen giúp mình bình tĩnh khi hệ thống có chuyện.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact wrap">
+      <p class="label reveal" data-vi="Liên hệ" data-en="Contact">Liên hệ</p>
+      <h2 class="reveal" data-vi="Sẵn sàng cho vị trí tiếp theo." data-en="Ready for my next role.">Sẵn sàng cho vị trí tiếp theo.</h2>
+      <p class="lede reveal" data-vi="Mình đang tìm kiếm cơ hội ở vị trí DevOps Engineer (hoặc Cloud / System Engineer), nơi mình có thể đóng góp vào việc xây dựng hạ tầng ổn định, tự động hóa và bảo mật. Sẵn sàng làm việc trực tiếp hoặc từ xa (Remote)."
+         data-en="I'm looking for opportunities as a DevOps Engineer (or Cloud / System Engineer), where I can help build stable, automated and secure infrastructure. Available on-site or remote.">Mình đang tìm kiếm cơ hội ở vị trí DevOps Engineer (hoặc Cloud / System Engineer), nơi mình có thể đóng góp vào việc xây dựng hạ tầng ổn định, tự động hóa và bảo mật. Sẵn sàng làm việc trực tiếp hoặc từ xa (Remote).</p>
+      <p class="cta reveal">
+        <a class="btn" href="mailto:nguyencongdinhh@gmail.com"><span>nguyencongdinhh@gmail.com</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <button class="btn ghost" type="button" id="copy" data-email="nguyencongdinhh@gmail.com"><span data-vi="Sao chép email" data-en="Copy email">Sao chép email</span></button>
+      </p>
+      <p class="socials reveal">
+        <a class="btn ghost sm" href="https://www.linkedin.com/in/cdinhnguyen" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost sm" href="https://github.com/Cndinh3124" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn ghost sm" href="https://www.facebook.com/cndinh0312" target="_blank" rel="noopener">Facebook</a>
+        <a class="btn ghost sm" href="https://www.tiktok.com/@dinnnh_" target="_blank" rel="noopener">TikTok</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <span>© <span id="year"></span> Nguyễn Công Định</span>
+      <span class="mono" data-vi="TP. Hồ Chí Minh, Việt Nam" data-en="Ho Chi Minh City, Vietnam">TP. Hồ Chí Minh, Việt Nam</span>
+      <a href="#top" data-vi="Lên đầu trang ↑" data-en="Back to top ↑">Lên đầu trang ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/main.js"></script>
+  <script src="assets/avatar-edit.js"></script>
+</body>
+</html>
